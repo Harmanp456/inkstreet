@@ -77,16 +77,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Ink Street — Premium Tattoo Studio · Baddi, Himachal Pradesh" },
+      {
+        name: "description",
+        content:
+          "Private tattoo studio in Baddi, Himachal Pradesh. Hand-drawn custom work, realism, blackwork, sleeves and fine line by Artist Abhi.",
+      },
+      { name: "author", content: "Ink Street Tattoo Studio" },
+      { name: "theme-color", content: "#0b0a08" },
+      { property: "og:title", content: "Ink Street — Premium Tattoo Studio" },
+      {
+        property: "og:description",
+        content: "A private studio for those who consider their body a gallery.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
+      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {

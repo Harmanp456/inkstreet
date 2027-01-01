@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="gold" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0d58a" />
+      <stop offset="50%" stop-color="#d4ae5c" />
+      <stop offset="100%" stop-color="#9e7834" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#d4ae5c" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0b0a08" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Obsidian dark base -->
+  <rect width="64" height="64" rx="14" fill="#0b0a08" />
+  <rect width="64" height="64" rx="14" fill="url(#glow)" />
+
+  <!-- Outer gold ring -->
+  <circle cx="32" cy="32" r="23.5" fill="none" stroke="url(#gold)" stroke-width="2" />
+
+  <!-- Subtle cardinal ticks -->
+  <path d="M32 5.5v3M32 55.5v3M5.5 32h3M55.5 32h3" stroke="url(#gold)" stroke-width="1.2" stroke-linecap="round" opacity="0.65" />
+
+  <!-- Sculpted serif "I" monogram (vector paths for crisp cross-platform rendering) -->
+  <path
+    d="M23.5 19.5h17v2.4h-2.9c-2 0-2.9 0.9-2.9 3v14.2c0 2.1 0.9 3 2.9 3h2.9v2.4h-17v-2.4h2.9c2 0 2.9-0.9 2.9-3V24.9c0-2.1-0.9-3-2.9-3h-2.9z"
+    fill="url(#gold)"
+  />
+
+  <!-- Delicate ink-drop diamond accent at bottom inside ring -->
+  <path d="M32 47.6l2 2.4-2 2.4-2-2.4z" fill="url(#gold)" opacity="0.9" />
+</svg>
